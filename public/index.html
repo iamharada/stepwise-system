@@ -395,7 +395,7 @@
    ***********************/
   function loadTask(taskNumber) {
     const paddedNumber = String(taskNumber).padStart(3, '0');
-    const filePath = `tasks/${paddedNumber}.md`;
+    const filePath = `tasks/ja/${paddedNumber}.md`;
     taskDescriptionContainer.innerHTML = `<p class="text-gray-500">課題を読み込み中...</p>`;
 
     fetch(filePath)
